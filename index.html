@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Compliance Website</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <nav class="navbar">
+                <a href="#" class="logo">
+                    <img src="assets/Logo.png" alt="Company Logo">
+                </a>
+                <ul class="nav-links">
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Our Services</a></li>
+                    <li><a href="#">Pricing</a></li>
+                    <li><a href="#">FAQ</a></li>
+                </ul>
+                <a href="#" class="contact-btn">Contact Us</a>
+                <div id="hamburger-icon" class="hamburger-icon">☰</div>
+            </nav>
+        </div>
+    </header>
+
+    <div id="menu-backdrop" class="menu-backdrop"></div>
+    <div id="mobile-menu" class="mobile-menu">
+        <div class="mobile-menu-header">
+             <a href="#" class="logo">
+                <img src="assets/Logo.png" alt="Company Logo">
+            </a>
+            <div id="close-icon" class="close-icon">×</div>
+        </div>
+        <ul class="mobile-nav-links">
+            <li><a href="#"><img src="assets/Home.png" alt=""> Home</a></li>
+            <li><a href="#"><img src="assets/AboutUs.png" alt=""> About Us</a></li>
+            <li><a href="#"><img src="assets/Our Services.png" alt=""> Our Services</a></li>
+            <li><a href="#"><img src="assets/Pricing.png" alt=""> Pricing</a></li>
+            <li><a href="#"><img src="assets/FAQ.png" alt=""> FAQ</a></li>
+            <li><a href="#"><img src="assets/Contact.png" alt=""> Contact</a></li>
+        </ul>
+        <a href="#" class="mobile-contact-btn">Contact Us</a>
+    </div>
+
+    <main>
+        <div class="container">
+            <section class="hero-section">
+                <div class="hero-text">
+                    <h1>Simplifying Compliance For Research Analysts</h1>
+                    <p>Stay Focused On Your Insights – We’ll Handle The Compliance. Our Expert Solutions Ensure Your Research Practices Meet Every Regulatory Requirement With Confidence And Ease</p>
+                    <ul class="features-list">
+                        <li><img src="assets/check-sign.png" alt="Checkmark"> End-To-End Compliance Support</li>
+                        <li><img src="assets/check-sign.png" alt="Checkmark"> Regulatory Filings Made Simple</li>
+                        <li><img src="assets/check-sign.png" alt="Checkmark"> Tailored Solutions For Independent Analysts & Firms</li>
+                    </ul>
+                    <div class="hero-buttons">
+                        <a href="#" class="btn-primary">Get Started</a>
+                        <a href="#" class="btn-secondary">Book a Consultation</a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <img src="assets/Banner Image.png" alt="Woman working on compliance">
+                </div>
+            </section>
+
+            <section class="why-section">
+                <div class="why-image">
+                    <img src="assets/Section2-image.png" alt="Compliance chart">
+                </div>
+                <div class="why-text">
+                    <h2>Why Compliance Matters For Research Analysts</h2>
+                    <p>In Today’s Regulatory Environment, Even A Small Oversight Can Lead To Penalties, Reputational Risks, And Loss Of Client Trust. We Help Research Analysts And Firms Navigate Complex Compliance Requirements So They Can Focus On Delivering High-Quality Research Without Worry.</p>
+                    <div class="why-features">
+                        <div class="feature-item">
+                            <img src="assets/Regulatory Clarity.png" alt="Icon">
+                            <div>
+                                <h3>Regulatory Clarity</h3>
+                                <p>We Decode Complex Compliance Rules Into Simple, Actionable Steps.</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <img src="assets/Hassle-Free Filings Clarity.png" alt="Icon">
+                            <div>
+                                <h3>Hassle-Free Filings Clarity</h3>
+                                <p>From Registration To Ongoing Reporting – We Manage It End-To-End.</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <img src="assets/Risk Protection.png" alt="Icon">
+                            <div>
+                                <h3>Risk Protection</h3>
+                                <p>Stay Ahead Of Audits, Inspections, And Compliance Gaps With Proactive Support.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+    
+    <script>
+      // Mobile Menu Functionality
+        const hamburgerIcon = document.getElementById('hamburger-icon');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const closeIcon = document.getElementById('close-icon');
+        const menuBackdrop = document.getElementById('menu-backdrop');
+     
+        // Function to open the mobile menu
+        function openMenu() {
+            mobileMenu.classList.add('show-menu');
+            menuBackdrop.classList.add('backdrop-show');
+        }
+       
+        // Function to close the mobile menu
+        function closeMenu() {
+            mobileMenu.classList.remove('show-menu');
+            menuBackdrop.classList.remove('backdrop-show');
+        }
+
+        // Event listeners for opening and closing the menu
+        hamburgerIcon.addEventListener('click', openMenu);
+        closeIcon.addEventListener('click', closeMenu);
+        menuBackdrop.addEventListener('click', closeMenu);
+    </script>
+    
+</body>
+</html>
